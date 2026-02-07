@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<link rel="stylesheet" type="text/css" href="style.css">
+		<link href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css" rel="stylesheet">
+		<script src="script.js"></script>
+		<link id="favicon" rel="shortcut icon" href="/Imgs/Logo/dark-ico.ico" type="image/x-icon">
+		<title>  IART - L'art de l'IA </title>
+	</head>
+	<body class="dark">
+		<input type="checkbox" id="toggle1" class="toggle1">
+		<label class="toggle" for="toggle1">
+			<i class="bx bxs-sun"></i>
+			<i class="bx bx-moon"></i>
+			<span class="ball"></span>
+		</label>
+		<header>
+			<img src="Imgs/Logo/dark-logo-trans.png" alt="Logo de votre site" width="65" height="65">
+			<h1> 
+				<span class="letter-1">I</span><span class="letter-2">A</span><span class="letter-2">R</span><span class="letter-2">T</span>
+			</h1>
+			<nav>
+				<ul>
+				  <li class="active" onclick="window.location.href='index.html'">
+					<a href="index.html" class="menu" title="Accueil">ACCUEIL</a>
+				  </li>
+				  <li onclick="window.location.href='page1.html'">
+					<a href="page1.html" class="menu" title="DALL·E">DALL·E</a>
+				  </li>
+				  <li onclick="window.location.href='page2.html'">
+					<a href="page2.html" class="menu" title="MIDJOURNEY">MIDJOURNEY</a>
+				  </li>
+				  <li onclick="window.location.href='page3.html'">
+					<a href="page3.html" class="menu" title="CRAIYON">CRAIYON</a>
+				  </li>
+				</ul>
+			</nav>
+		</header>
+
+		<section>
+		<article>
+			<h2> OEUVRES À LA UNE </h2>
+
+			<div class="slider">
+				
+				<div class="slides">
+				  <!--radio buttons start-->
+				  <input type="radio" name="radio-btn" id="radio1">
+				  <input type="radio" name="radio-btn" id="radio2">
+				  <input type="radio" name="radio-btn" id="radio3">
+				  <input type="radio" name="radio-btn" id="radio4">
+				  <!--radio buttons end-->
+	
+				  <!--slide images start-->
+				  <div class="slide first">
+					<img src="Imgs/Tableaux/DALL-E/teddy.jpg">
+				  </div>
+				  <div class="slide">
+					<img src="Imgs/Tableaux/CRAIYON/SAKURA.png">
+				  </div>
+				  <div class="slide">
+					<img src="Imgs/Tableaux/MIDJOURNEY/donuts.png">
+				  </div>
+				  <div class="slide">
+					<img src="Imgs/Tableaux/DALL-E/kingrat.png">
+				  </div>
+				  <!--slide images end-->
+	
+				  <!--automatic navigation start-->
+				  <div class="navigation-auto">
+					<div class="auto-btn1"></div>
+					<div class="auto-btn2"></div>
+					<div class="auto-btn3"></div>
+					<div class="auto-btn4"></div>
+				  </div>
+	
+				  <!--automatic navigation end-->
+				</div>
+	
+				<!--manual navigation start-->
+				<div class="navigation-manual">
+				  <label for="radio1" class="manual-btn"></label>
+				  <label for="radio2" class="manual-btn"></label>
+				  <label for="radio3" class="manual-btn"></label>
+				  <label for="radio4" class="manual-btn"></label>
+				</div>
+	
+				<!--manual navigation end-->
+			  </div>
+	
+			  <script type="text/javascript">
+				var counter = 1;
+				setInterval(function(){
+				  document.getElementById('radio' + counter).checked = true;
+				  counter++;
+				  if(counter > 4){
+					counter = 1;
+				  }
+				}, 5000);
+				</script>
+
+		</article>
+
+			<article>
+				
+				<h2> PRESENTATION </h2>
+				<p> Bienvenue dans notre galerie d'art en ligne, un lieu où l'art et l'intelligence artificielle
+					se rencontrent pour créer une expérience artistique unique et captivante. Nous sommes
+					enchanté de vous présenter notre vision et notre collection exceptionnelle.
+					<br></br>
+					Notre galerie d'art en ligne est bien plus qu'un simple lieu virtuel pour admirer des œuvres d'art.
+					C'est un espace où l'intelligence artificielle devient un véritable partenaire créatif,
+					générant des œuvres d'une beauté et d'une originalité surprenantes. Que ce soit des statues
+					qui semblent prendre vie, des dessins qui capturent l'essence de l'émotion humaine, des peintures
+					qui transmettent des paysages imaginaires ou encore des photographies qui figent l'instant présent,
+					chaque création est le fruit d'une collaboration harmonieuse entre l'artiste et l'IA.
+					<br></br>
+					Notre équipe d'artistes talentueux et d'experts en intelligence artificielle travaille sans relâche
+					pour repousser les limites de la créativité. Nous explorons les possibilités infinies offertes par
+					l'IA pour produire des œuvres d'art qui suscitent l'émerveillement et l'inspiration. Chaque pièce
+					exposée dans notre galerie est soigneusement sélectionnée pour sa qualité esthétique, sa puissance
+					émotionnelle et son originalité. Que vous soyez amateur d'art contemporain, d'art abstrait ou de
+					styles plus traditionnels, vous trouverez des créations qui sauront éveiller votre curiosité et
+					ravir vos sens.
+					<br></br>
+					Nous sommes fiers de promouvoir non seulement le résultat final, mais aussi le processus créatif
+					derrière chaque œuvre. Chaque pièce est accompagnée d'une description détaillée, vous permettant
+					de plonger dans l'univers de l'artiste et de comprendre le cheminement qui a conduit à sa création.
+					Nous croyons en la valeur de l'histoire de l'art et nous nous efforçons de créer un lien significatif
+					entre les spectateurs et les créateurs.
+					<br></br>
+					Parcourez notre galerie virtuelle à votre rythme, laissez-vous emporter par la beauté des formes,
+					des couleurs et des émotions qui s'entrelacent. Que vous soyez un collectionneur passionné,
+					un professionnel à la recherche d'une œuvre d'art unique pour votre espace ou simplement un amoureux
+					de l'art en quête d'inspiration, notre galerie d'art en ligne est l'endroit idéal pour vous.
+					<br></br>
+					Nous vous invitons à plonger dans cet univers fascinant où l'art et l'intelligence artificielle se rejoignent
+					pour créer des chefs-d'œuvre uniques. Explorez, découvrez et laissez-vous émerveiller par la magie de la créativité
+					sans limites. Bienvenue dans notre galerie d'art en ligne, où l'art rencontre l'IA pour transcender les frontières
+					de l'imagination.
+					<br></br>
+				</p>
+			</article>
+		</section>
+	
+		<footer>
+			<a target="_blank" href="https://twitter.com/IArt_fr"> Nous contacter !</a>
+		</footer>
+	</body>
+</html>
